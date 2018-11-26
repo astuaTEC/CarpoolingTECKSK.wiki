@@ -1,1 +1,1 @@
-.
+![criticalidad](https://github.com/astuaTEC/CarpoolingTECKSK/blob/master/Criticalidad.png)
