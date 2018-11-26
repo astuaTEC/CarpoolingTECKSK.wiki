@@ -1,1 +1,1 @@
-![Driver](https://github.com/astuaTEC/CarpoolingTECKSK/blob/master/Driagrama%20de%20clases%20Driver.png)
+![Student](https://github.com/astuaTEC/CarpoolingTECKSK/blob/master/Driagrama%20de%20clases%20Student.png)![Driver](https://github.com/astuaTEC/CarpoolingTECKSK/blob/master/Driagrama%20de%20clases%20Driver.png)
